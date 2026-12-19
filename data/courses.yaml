@@ -1,0 +1,67 @@
+# Paar-Tanzkurse in Münster. Nur real existierende Anbieter; Angaben stammen von den Webseiten der Anbieter.
+# Felder: name, style, description, url, format, price, date, address, emoji, source_checked_on.
+# Leere/fehlende Felder werden nicht angezeigt. Nichts raten: lieber weglassen.
+# source_checked_on = Datum, an dem Link und Angaben zuletzt geprüft wurden (tools/check_links.py prüft die Links).
+
+courses:
+  - name: "Tanzschule Husemeyer – Gesellschaftstanz"
+    style: "Gesellschaftstanz"
+    description: "Walzer, Disco, Swing, Latino und Tango im Grundkurs (WTP 1) – ohne Vorkenntnisse, auch ohne feste Tanzpartnerin oder festen Tanzpartner buchbar."
+    url: "https://tanzschule-husemeyer.de/tanzen/erwachsene/"
+    format: "Anfänger-Paarkurs (Casino WTP 1)"
+    price: "65 € pro Person und Monat (Grundlaufzeit 4 Monate)"
+    date: "Dienstag, Mittwoch, Donnerstag oder Sonntag – Termine auf der Website"
+    address: "Salzmannstr. 56a, 48147 Münster"
+    emoji: "💃"
+    source_checked_on: 2026-12-14
+
+  - name: "Tanzschule Husemeyer – Hochzeit & Party"
+    style: "Hochzeitstanz"
+    description: "Langsamer und Wiener Walzer plus Discofox-Grundlagen: ideal für den Ehrentanz oder um auf jeder Party locker mitzutanzen."
+    url: "https://tanzschule-husemeyer.de/tanzen/erwachsene/hochzeit-und-partykurse/"
+    format: "Kompaktkurs, 3 × 60 Minuten"
+    price: "90 € pro Person"
+    date: "Nächste Starts: 12.01.2027 (Di) und 13.01.2027 (Mi)"
+    address: "Salzmannstr. 56a, 48147 Münster"
+    emoji: "💒"
+    source_checked_on: 2026-12-14
+
+  - name: "Tanzschule Husemeyer – Discofox"
+    style: "Discofox"
+    description: "Der Allrounder unter den Tänzen für Disco, Party und Hochzeiten – leichte Grundkombinationen mit vielen Variationen."
+    url: "https://tanzschule-husemeyer.de/tanzen/erwachsene/disco-fox/"
+    format: "Anfängerkurs (Grundstufe), 4 × 50 Minuten"
+    price: "90 € pro Person"
+    date: "Grundstufe ab 20.01.2027 (Mi)"
+    address: "Salzmannstr. 56a, 48147 Münster"
+    emoji: "🕺"
+    source_checked_on: 2026-12-14
+
+  - name: "Tanzschule Driese – Grundkurs für Paare"
+    style: "Gesellschaftstanz"
+    description: "Basis-Class im Welttanzprogramm: Blues, Discofox, Langsamer und Wiener Walzer, Tango, Foxtrott und Cha-Cha-Cha."
+    url: "https://www.driese.de/tanzkurse/erwachsene"
+    format: "Basis-Class für Paare, 4 oder 8 Einheiten à 60 Minuten"
+    date: "Starts: 10.01.2027 (So) und 26.01.2027 (Di)"
+    emoji: "🎩"
+    source_checked_on: 2026-12-14
+
+  - name: "Tanzschule Driese – Discofox"
+    style: "Discofox"
+    description: "Der beliebteste Partytanz: unzählige Figuren und Kombinationen, tanzbar zu fast jeder Musik."
+    url: "https://www.driese.de/tanzkurse/discofox-kurse"
+    format: "Discofox Stufe 1, 4 × 60 Minuten"
+    price: "60 € pro Person"
+    date: "Start: 21.01.2027 (Do)"
+    emoji: "🪩"
+    source_checked_on: 2026-12-14
+
+  - name: "Salsomania – Salsa & Latin"
+    style: "Salsa"
+    description: "Münsters erste Salsa-Tanzschule: Salsa, Bachata und Kizomba in lateinamerikanischer Atmosphäre. Eine Probestunde für 10 € wird bei Anmeldung angerechnet."
+    url: "https://salsomania.de/tanzschule/"
+    format: "Kurse als Paar oder Einzelperson buchbar"
+    price: "ab 78 € pro Person (6 × 1 Stunde)"
+    address: "Mauritzstr. 30, 48143 Münster"
+    emoji: "🌶️"
+    source_checked_on: 2026-12-14

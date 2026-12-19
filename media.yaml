@@ -1,0 +1,230 @@
+# Medien (GIFs) – ausschließlich externe Links, keine Dateien im Repo.
+# Alle Pudgy-Penguins-GIFs stammen von den offiziellen Pudgy-Kanälen auf GIPHY (https://giphy.com) und zeigen
+# den blauen Pinguin. Ausnahmen: das Minion-GIF bei der Quiz-Antwort "Banane" und die Paar-GIFs im Reveal (blau + rosa).
+# "page" verweist auf die GIPHY-Seite zum Prüfen.
+# Jedes GIF kommt genau einmal in der App vor (das prüft ein Test) – so erscheint nie dasselbe Bild zweimal.
+# Pro Bildschirm werden höchstens 1–2 Medien gleichzeitig angezeigt.
+# Vor dem Reveal (Schritte 0–3) dürfen alt-Texte, Schlüssel und Fallbacks das Geschenk nicht verraten.
+
+media:
+  # ---------------------------------------------------------------- Schritt 0
+  - key: intro_welcome
+    url: https://media.giphy.com/media/tRC3xgd4nNbTIf1Smi/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-hi-hey-oh-tRC3xgd4nNbTIf1Smi
+    alt: "Der blaue Pudgy-Pinguin ruft fröhlich: Hello!"
+    used_in_step: 0
+    fallback: "🐧👋"
+
+  # ---------------------------------------------------------------- Schritt 1 (Quiz)
+  - key: quiz_1_fries
+    url: https://media.giphy.com/media/cgvqnKY0eI2QaLjVFg/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-happy-wow-excited-cgvqnKY0eI2QaLjVFg
+    alt: "Ein Pudgy-Pinguin lächelt zufrieden"
+    used_in_step: 1
+    fallback: "🐧🍟"
+
+  - key: quiz_1_chocolate
+    url: https://media.giphy.com/media/NsOBLrtyN2Qjrh3Gcj/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-penguin-pudgy-pengu-NsOBLrtyN2Qjrh3Gcj
+    alt: "Der blaue Pudgy-Pinguin schleckt glücklich an einem herzförmigen Lutscher"
+    used_in_step: 1
+    fallback: "🐧🍫"
+
+  - key: quiz_1_banana
+    url: https://media.giphy.com/media/bh4jzePjmd9iE/giphy.gif
+    page: https://giphy.com/gifs/funny-minions-banana-bh4jzePjmd9iE
+    alt: "Ein Minion ruft begeistert: Banana!"
+    used_in_step: 1
+    fallback: "🐧🍌"
+
+  - key: quiz_1_surprise
+    url: https://media.giphy.com/media/4LvXdCg7pEhzLmSb6H/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-surprise-gift-present-4LvXdCg7pEhzLmSb6H
+    alt: "Ein Pudgy-Pinguin sitzt neben einem Geschenk"
+    used_in_step: 1
+    fallback: "🐧✨"
+
+  - key: quiz_2_sneaker
+    url: https://media.giphy.com/media/MyaiAAVyqrb8SDKnmJ/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-happy-cool-like-MyaiAAVyqrb8SDKnmJ
+    alt: "Ein Pudgy-Pinguin mit Pixel-Sonnenbrille sieht richtig cool aus"
+    used_in_step: 1
+    fallback: "🐧👟"
+
+  - key: quiz_2_flipflops
+    url: https://media.giphy.com/media/Nki5luTnicsOOkXlEE/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-shocked-surprised-shocking-Nki5luTnicsOOkXlEE
+    alt: "Ein Pudgy-Pinguin reißt vor Schreck die Augen auf"
+    used_in_step: 1
+    fallback: "🐧🩴"
+
+  - key: quiz_2_boots
+    url: https://media.giphy.com/media/ok3FPOUeTQLppdhSgP/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-thinking-think-calculate-ok3FPOUeTQLppdhSgP
+    alt: "Ein Pudgy-Pinguin rechnet vor einer vollgekritzelten Tafel"
+    used_in_step: 1
+    fallback: "🐧🥾"
+
+  - key: quiz_2_socks
+    url: https://media.giphy.com/media/eCBD4vSbwMPhW3CWEU/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-zzz-zz-zzzz-eCBD4vSbwMPhW3CWEU
+    alt: "Der blaue Pudgy-Pinguin kuschelt sich gemütlich in eine Decke"
+    used_in_step: 1
+    fallback: "🐧🧦"
+
+  - key: quiz_3_olympic
+    url: https://media.giphy.com/media/Fh70HQ5p4IiFxy1CVN/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-motivation-you-got-this-can-do-Fh70HQ5p4IiFxy1CVN
+    alt: "Der blaue Pudgy-Pinguin feuert dich mit Pompons an"
+    used_in_step: 1
+    fallback: "🐧🥇"
+
+  - key: quiz_3_stumble
+    url: https://media.giphy.com/media/T2UkznScvFRLpoPhKl/giphy.gif
+    page: https://giphy.com/gifs/PudgyMemez-penguin-pudgy-pengu-T2UkznScvFRLpoPhKl
+    alt: "Ein Pudgy-Pinguin prustet vor Lachen"
+    used_in_step: 1
+    fallback: "🐧😂"
+
+  - key: quiz_3_depends
+    url: https://media.giphy.com/media/pI1iEGgz23RwMhggX8/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-confused-thinking-pudgy-pI1iEGgz23RwMhggX8
+    alt: "Ein Pudgy-Pinguin kratzt sich verwirrt am Kopf"
+    used_in_step: 1
+    fallback: "🐧🎲"
+
+  - key: quiz_4_evening
+    url: https://media.giphy.com/media/7uLcbmuNQXATByrHzU/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-cute-heart-hearts-7uLcbmuNQXATByrHzU
+    alt: "Ein Pudgy-Pinguin hat ein leuchtendes Herz in der Brust"
+    used_in_step: 1
+    fallback: "🐧🌙"
+
+  - key: quiz_4_weekend
+    url: https://media.giphy.com/media/aniGmMRsKbDGjc2oR6/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-happy-excited-exciting-aniGmMRsKbDGjc2oR6
+    alt: "Ein Pudgy-Pinguin wippt entspannt und zufrieden"
+    used_in_step: 1
+    fallback: "🐧☀️"
+
+  - key: quiz_4_now
+    url: https://media.giphy.com/media/ZZi133tP9F1njNWt4X/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-wait-for-me-up-ZZi133tP9F1njNWt4X
+    alt: "Der blaue Pudgy-Pinguin hüpft ungeduldig auf und ab"
+    used_in_step: 1
+    fallback: "🐧⚡"
+
+  # ---------------------------------------------------------------- Schritt 2 (Hinweise)
+  - key: hint_1_heart
+    url: https://media.giphy.com/media/67RedXQwMSyUfyc7St/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-love-cute-heart-67RedXQwMSyUfyc7St
+    alt: "Ein Pudgy-Pinguin steht neben einem pochenden Herzen"
+    used_in_step: 2
+    fallback: "🐧❤️"
+
+  - key: hint_2_music
+    url: https://media.giphy.com/media/IvTi5rOBjS0VozUvne/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-music-party-happy-dance-IvTi5rOBjS0VozUvne
+    alt: "Ein Pudgy-Pinguin wippt fröhlich und zeigt seine Muskeln"
+    used_in_step: 2
+    fallback: "🐧🎵"
+
+  - key: hint_3_move
+    url: https://media.giphy.com/media/3hY0CPRzQJXbJkeULp/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-workout-diet-cardio-3hY0CPRzQJXbJkeULp
+    alt: "Der blaue Pudgy-Pinguin schnauft auf dem Laufband: Keep going!"
+    used_in_step: 2
+    fallback: "🐧🏃"
+
+  - key: hint_4_together
+    url: https://media.giphy.com/media/xOhBDkqhKj1OHA1wTJ/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-heart-ily-iloveyou-xOhBDkqhKj1OHA1wTJ
+    alt: "Der blaue Pudgy-Pinguin hält ein Herz in den Flossen"
+    used_in_step: 2
+    fallback: "🐧💕"
+
+  # ---------------------------------------------------------------- Schritt 3 (falsche Rateversuche, der Reihe nach)
+  - key: wrong_1
+    url: https://media.giphy.com/media/DlhNQRaES4JJixZ0Ch/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-shock-surprised-gasp-DlhNQRaES4JJixZ0Ch
+    alt: "Der blaue Pudgy-Pinguin ruft erschrocken: Oh!"
+    used_in_step: 3
+    fallback: "🐧🙃"
+
+  - key: wrong_2
+    url: https://media.giphy.com/media/tfzQWv6Vjg9cE0aP0h/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-huh-question-interesting-tfzQWv6Vjg9cE0aP0h
+    alt: "Der blaue Pudgy-Pinguin schaut ratlos und hat Fragezeichen über dem Kopf"
+    used_in_step: 3
+    fallback: "🐧❄️"
+
+  - key: wrong_3
+    url: https://media.giphy.com/media/MCg77RO30aUk5tYerZ/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-no-nope-do-not-want-MCg77RO30aUk5tYerZ
+    alt: "Der blaue Pudgy-Pinguin schüttelt den Kopf: Nope"
+    used_in_step: 3
+    fallback: "🐧🤭"
+
+  - key: wrong_4
+    url: https://media.giphy.com/media/CIHLgA921t9XYLE0jS/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-what-shocked-huh-CIHLgA921t9XYLE0jS
+    alt: "Der blaue Pudgy-Pinguin fragt ungläubig: What?"
+    used_in_step: 3
+    fallback: "🐧😮"
+
+  - key: wrong_5
+    url: https://media.giphy.com/media/spBMXs3KzdfCOvMaxm/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-sad-cry-sadge-spBMXs3KzdfCOvMaxm
+    alt: "Ein Pudgy-Pinguin liegt im Sitzsack und schaut aufs Handy"
+    used_in_step: 3
+    fallback: "🐧🥺"
+
+  - key: wrong_6
+    url: https://media.giphy.com/media/yrEiAMkofNLJkexmpi/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-got-em-mogged-lmeow-yrEiAMkofNLJkexmpi
+    alt: "Ein Pudgy-Pinguin hält sich verlegen die Flosse vor den Schnabel"
+    used_in_step: 3
+    fallback: "🐧😆"
+
+  - key: wrong_7
+    url: https://media.giphy.com/media/tZ8O6ZOs2xwmzVABzJ/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-no-bonk-bonked-tZ8O6ZOs2xwmzVABzJ
+    alt: "Ein Pudgy-Pinguin schaut ganz unschuldig"
+    used_in_step: 3
+    fallback: "🐧🙅"
+
+  - key: wrong_8
+    url: https://media.giphy.com/media/3SD8d0xevCsk3OIfC1/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-shocked-shock-shook-3SD8d0xevCsk3OIfC1
+    alt: "Der blaue Pudgy-Pinguin reißt entsetzt den Schnabel auf"
+    used_in_step: 3
+    fallback: "🐧😬"
+
+  # ---------------------------------------------------------------- Schritt 4 (Reveal)
+  - key: reveal_dance
+    url: https://media.giphy.com/media/hA0bU8VRyg84lAfSes/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-happy-dance-celebrate-hA0bU8VRyg84lAfSes
+    alt: "Der blaue Pudgy-Pinguin tanzt fröhlich mit erhobenen Flossen"
+    used_in_step: 4
+    fallback: "🐧💃"
+
+  - key: reveal_dance_2
+    url: https://media.giphy.com/media/fxxu2DZMkBFqbJ8ofB/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-dance-dress-flippers-fxxu2DZMkBFqbJ8ofB
+    alt: "Ein rosa Pudgy-Pinguin im roten Kleid tanzt mit erhobenen Flossen"
+    used_in_step: 4
+    fallback: "🐧👗"
+
+  - key: reveal_dance_3
+    url: https://media.giphy.com/media/lzQc59AO0RnWgym7a4/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-dance-dancing-slow-lzQc59AO0RnWgym7a4
+    alt: "Ein blauer und ein rosa Pudgy-Pinguin tanzen eng umschlungen zwischen Herzen"
+    used_in_step: 4
+    fallback: "🐧💕🐧"
+
+  - key: reveal_dance_4
+    url: https://media.giphy.com/media/UX3zmPDmbxlfOJBwSp/giphy.gif
+    page: https://giphy.com/gifs/pudgypenguins-i-love-you-u-just-married-UX3zmPDmbxlfOJBwSp
+    alt: "Ein blauer und ein rosa Pudgy-Pinguin tanzen glücklich nebeneinander"
+    used_in_step: 4
+    fallback: "🐧💞🐧"

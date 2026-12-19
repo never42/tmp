@@ -1,0 +1,170 @@
+# Alle Texte der App. Du kannst sie ohne Code-Kenntnisse ändern.
+# Platzhalter in Texten: {RECIPIENT_NAME} und {SENDER_NAME}
+#
+# WICHTIG: In den Texten für Intro, Quiz, Hinweise und Raten (Schritte 0–3) darf das
+# Geschenk nicht verraten werden. Ein Test (tests/test_content.py) prüft das.
+
+RECIPIENT_NAME: "Anja"
+SENDER_NAME: "Julian"
+
+app:
+  page_title: "Eine Überraschung für Anja 🐧"   # neutral lassen: erscheint im Browser-Tab
+  page_icon: "🐧"
+
+features:
+  show_media: true     # false = überall Emoji statt GIFs
+  balloons: true       # Ballons beim Reveal
+  snow: true           # Schneeflocken beim Reveal
+
+texts:
+  # ---------------------------------------------------------------- Schritt 0
+  intro:
+    title: "Hallo {RECIPIENT_NAME}! 💙"
+    teaser: "Ein kleiner Pinguin hat mir verraten, dass du eine Überraschung verdienst …"
+    body: >-
+      Ich habe mir etwas ganz Besonderes für dich ausgedacht – aber verraten wird
+      nichts, zumindest nicht einfach so. Erst musst du ein paar Fragen
+      beantworten, Hinweise sammeln und dein hübsches Köpfchen anstrengen. 😏
+    start_button: "Los geht's! 🚀"
+    media: intro_welcome
+
+  # ---------------------------------------------------------------- Schritt 1
+  quiz:
+    title: "Warm-up 🔥"
+    progress: "Frage {n} von {total}"
+    your_answer: "Deine Antwort:"
+    next_button: "Nächste Frage →"
+    finish_button: "Weiter zu den Hinweisen →"
+    questions:
+      - hint: "Es ist nichts zum Essen. (Ja, ich weiß. Tut mir auch leid.)"
+        question: "Was hättest du stattdessen am liebsten bekommen?"
+        options:
+          - label: "Einen Berg Pommes 🍟"
+            feedback: "Respekt, du denkst in Kohlenhydraten! Ich merk's mir für unser nächstes Date."
+            media: quiz_1_fries
+          - label: "Schokolade, viel Schokolade 🍫"
+            feedback: "Verständlich, {RECIPIENT_NAME}. Notiert – und der Vorrat wird aufgestockt."
+            media: quiz_1_chocolate
+          - label: "Eine Banane 🍌"
+            feedback: "Ein Mensch mit Geschmack. Die Minions sind stolz auf dich."
+            media: quiz_1_banana
+          - label: "Ehrlich? Hauptsache Überraschung ✨"
+            feedback: "Genau die richtige Einstellung! Und die kommt gleich."
+            media: quiz_1_surprise
+
+      - hint: "Du brauchst bequeme Schuhe."
+        question: "Welche Schuhe würdest du dafür anziehen?"
+        options:
+          - label: "Sneaker 👟"
+            feedback: "Klassiker. Sicher und stylisch – wie du."
+            media: quiz_2_sneaker
+          - label: "Flip-Flops 🩴"
+            feedback: "Mutig! Meine Zehen haben schon Angst."
+            media: quiz_2_flipflops
+          - label: "Gummistiefel 🥾"
+            feedback: "Falls es nass wird? Ich liebe deine Planung."
+            media: quiz_2_boots
+          - label: "Kuschelsocken 🧦"
+            feedback: "Auch eine Antwort. Eine gemütliche – ganz meins."
+            media: quiz_2_socks
+
+      - hint: "Man braucht dafür zu zweit Koordination."
+        question: "Wie gut ist deine Koordination, ganz ehrlich?"
+        options:
+          - label: "Olympiareif 🥇"
+            feedback: "Selbstbewusstsein ist die halbe Miete. Dann musst du ja nur auf mich aufpassen."
+            media: quiz_3_olympic
+          - label: "Ich stolpere über gerade Linien 🙈"
+            feedback: "Super Voraussetzung, da sind wir schon zwei. Ehrlichkeit zählt."
+            media: quiz_3_stumble
+          - label: "Kommt auf den Tag an 🎲"
+            feedback: "Das Wetter spielt sicher auch eine Rolle."
+            media: quiz_3_depends
+
+      - hint: "Es passiert garantiert nicht allein vor dem Fernseher."
+        question: "Wann würdest du so etwas am liebsten machen?"
+        options:
+          - label: "Abends, wenn der Tag vorbei ist 🌙"
+            feedback: "Der Feierabend-Typ. Gute Wahl, dann haben wir Zeit nur für uns."
+            media: quiz_4_evening
+          - label: "Am Wochenende, ausgeschlafen ☀️"
+            feedback: "Eine Frau mit Plan. Beeindruckend."
+            media: quiz_4_weekend
+          - label: "Sofort! Jetzt! Gleich! ⚡"
+            feedback: "Geduld, junger Padawan. Gleich ist es so weit."
+            media: quiz_4_now
+
+  # ---------------------------------------------------------------- Schritt 2
+  hints:
+    title: "Hinweise 🔍"
+    intro: "Deck einen Hinweis nach dem anderen auf – sie werden immer konkreter."
+    progress: "{n} von {total} Hinweisen"
+    reveal_button: "Nächsten Hinweis aufdecken 🔍"
+    continue_button: "Ich will raten! 🎯"
+    items:
+      - emoji: "🥁"
+        title: "Hinweis 1: Takt"
+        text: "Es hat etwas mit Rhythmus zu tun. Dein Herz macht das übrigens schon dein ganzes Leben lang – und bei mir macht es manchmal einen Extra-Schlag, wenn du lachst."
+        media: hint_1_heart
+      - emoji: "🎵"
+        title: "Hinweis 2: Klang"
+        text: "Es kommt Musik vor. Und zwar nicht in Hörbuch-Lautstärke."
+        media: hint_2_music
+      - emoji: "👟"
+        title: "Hinweis 3: Bewegung"
+        text: "Du bewegst dich dabei – und zwar mehr als nur vom Sofa zum Kühlschrank."
+        media: hint_3_move
+      - emoji: "👫"
+        title: "Hinweis 4: Gesellschaft"
+        text: "Du machst es nicht allein. Eine zweite Person ist Pflicht – und zwar ich. 😉"
+        media: hint_4_together
+    rhythm:
+      title: "Mini-Spiel: Klopf den Rhythmus nach 🥁"
+      instructions: "Drück die Knöpfe in genau dieser Reihenfolge – dein Rhythmusgefühl wird gleich getestet."
+      pattern_label: "Zum Nachmachen"
+      pattern: [clap, stomp, clap, clap]
+      clap_label: "Klatschen"
+      stomp_label: "Stampfen"
+      your_rhythm: "Dein Rhythmus"
+      success: "Perfekt! Das Taktgefühl ist da. 🎉"
+      fail: "Fast! Noch mal von vorn – du schaffst das. 💪"
+
+  # ---------------------------------------------------------------- Schritt 3
+  guess:
+    title: "Rate-Runde 🎯"
+    intro: "Jetzt bist du dran, {RECIPIENT_NAME}. Was glaubst du, was du bekommst? Du hast beliebig viele Versuche."
+    label: "Was glaubst du, bekommst du?"
+    placeholder: "Deine Idee …"
+    submit_button: "Raten! 🎯"
+    give_up_button: "Ich gebe auf 🏳️"
+    empty: "Da steht ja nichts! Mut zur Lücke ist bei uns nicht gefragt. 😄"
+    # Pro falschem Versuch das nächste GIF und die nächste Antwort (gleiche Reihenfolge)
+    wrong_media: [wrong_1, wrong_2, wrong_3, wrong_4, wrong_5, wrong_6, wrong_7, wrong_8]
+    wrong_replies:
+      - "Hmm, nicht ganz. Aber die Idee hat Stil! 😅"
+      - "Kalt, kalt, kalt … ❄️ Denk an die Hinweise!"
+      - "Nope. Aber ich liebe deine Fantasie! 🦄"
+      - "Fast … nein, doch nicht. Noch ein Versuch? 🙃"
+      - "Das wäre auch schön, aber leider nein. Schau dir die Hinweise noch mal an! 🔍"
+      - "Haha, du bist süß, {RECIPIENT_NAME}. Aber leider falsch. 😆"
+      - "Streng genommen: nein. Aber ich schreib's mir für später auf. 📝"
+      - "Uiuiui, jetzt wird's spannend! Aber immer noch nicht richtig. 😬"
+
+  # ---------------------------------------------------------------- Schritt 4 (Reveal)
+  reveal:
+    guessed: "Du hast es erraten!! 🥳"
+    gave_up: "Aufgeben ist völlig okay – hier kommt die Auflösung! 🏳️"
+    headline: "{RECIPIENT_NAME}, du bekommst einen **Paar-Tanzkurs** – mit mir! 💃🕺"
+    media: [reveal_dance, reveal_dance_2, reveal_dance_3, reveal_dance_4]
+    continue_button: "Zeig mir die Kurse! →"
+
+  # ---------------------------------------------------------------- Schritt 5 (Kacheln)
+  courses:
+    title: "Such dir einen Kurs aus 💃"
+    intro: "Ein paar Ideen für Paar-Tanzkurse in Münster – such dir den aus, der zu uns passt."
+    filter_label: "Tanzstil"
+    link_button: "Zum Kurs →"
+    no_link: "Link folgt"
+    checked_label: "Stand: {date}"
+    empty: "Gerade kann ich dir keine Vorschläge anzeigen – frag einfach {SENDER_NAME}. 😉"
+    disclaimer: "Angaben ohne Gewähr – bitte direkt beim Anbieter prüfen."
